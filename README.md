@@ -1,4 +1,3 @@
-
 ---
 ospool:
     path: software_examples/ai/tutorial-sleap/README.md
